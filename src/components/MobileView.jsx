@@ -35,17 +35,10 @@ export default function MobileView({
   warning,
 }) {
   return (
-    /* Outer phone shell */
-    <div className="w-[380px] max-w-full bg-black rounded-[46px] p-3 shadow-xl">
-      <div className="bg-white rounded-[38px] overflow-hidden relative">
+    <div className="w-full max-w-[430px] bg-white rounded-[32px] overflow-hidden relative shadow-sm">
 
-        {/* Notch */}
-        <div className="flex justify-center pt-2 pb-1">
-          <div className="w-24 h-5 bg-black rounded-full" aria-hidden="true" />
-        </div>
-
-        {/* Scrollable content area */}
-        <div className="px-5 pb-40 pt-1 max-h-[700px] overflow-y-auto">
+      {/* Scrollable content area */}
+      <div className="px-5 pb-40 pt-4 max-h-[850px] overflow-y-auto">
 
           {/* Header */}
           <header className="flex items-center justify-between mt-1">
@@ -149,7 +142,6 @@ export default function MobileView({
           </div>
         </div>
 
-      </div>
     </div>
   );
 }
