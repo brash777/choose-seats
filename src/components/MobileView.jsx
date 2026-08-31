@@ -60,6 +60,7 @@ export default function MobileView({
                 Choose Seats
               </h1>
               <p className="text-[11px] text-gray-400">BOG → MDE · 12 SEP</p>
+
             </div>
             <div
               aria-label="Avatar JR"
@@ -87,7 +88,7 @@ export default function MobileView({
               {section.name} · Sec {section.id}
             </h2>
             <span className="text-[11px] text-gray-400">
-              {freeCount} libres · ${section.price} / asiento
+              {freeCount} free · ${section.price} / seat
             </span>
           </div>
 
@@ -117,7 +118,7 @@ export default function MobileView({
           <div className="flex items-center gap-2 overflow-x-auto pb-3 -mx-1 px-1">
             {allChips.length === 0 ? (
               <span className="text-[12px] text-white/40">
-                Selecciona tus asientos
+                No seats selected
               </span>
             ) : (
               allChips.map((c) => (
@@ -141,9 +142,9 @@ export default function MobileView({
             </div>
             <button
               disabled={totalSelectedCount === 0}
-              className="bg-[#CFFF4D] disabled:bg-white/10 disabled:text-white/30 text-black font-semibold text-[14px] rounded-2xl px-6 py-3 hover:brightness-95 transition"
+              className="bg-[#CFFF4D] disabled:bg-[#CFFF4D]/60 disabled:text-black/40 text-black font-semibold text-[14px] rounded-2xl px-6 py-3 hover:brightness-95 transition"
             >
-              Confirmar ({totalSelectedCount})
+              Confirm ({totalSelectedCount})
             </button>
           </div>
         </div>

@@ -28,10 +28,10 @@ const PREMIUM_OCCUPIED = new Set([
 
 const ECONOMY_OCCUPIED = new Set(["19C", "19F", "23B", "26A"]);
 
-// ─── Initial pre-selected seats (demo state) ──────────────────────────────────
+// ─── Initial pre-selected seats (none by default) ────────────────────────────
 
-const BUSINESS_INITIAL_SELECTED = ["1A", "2A", "3A", "4A"];
-const PREMIUM_INITIAL_SELECTED  = ["9A", "9B", "9C", "9D"];
+const BUSINESS_INITIAL_SELECTED = [];
+const PREMIUM_INITIAL_SELECTED  = [];
 
 // ─── Section definitions ──────────────────────────────────────────────────────
 

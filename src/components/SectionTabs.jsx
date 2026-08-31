@@ -47,9 +47,9 @@ export default function SectionTabs({
       {/* Legend (desktop only) */}
       {legend && (
         <div className="hidden md:flex items-center gap-4 text-[13px] text-gray-500">
-          <LegendItem color="#E7E7EA" label="Disponible" />
-          <LegendItem color="#9C9CA3" label="Ocupado" />
-          <LegendItem color="#5D4FEB" label="Tu selección" />
+          <LegendItem color="#E7E7EA" label="Available" />
+          <LegendItem color="#9C9CA3" label="Occupied" />
+          <LegendItem color="#5D4FEB" label="Your selection" />
         </div>
       )}
     </div>

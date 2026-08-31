@@ -70,7 +70,7 @@ export default function ChooseSeats() {
         setWarning("");
       } else {
         if (totalSelectedCount >= MAX_SELECTABLE) {
-          setWarning(`Puedes seleccionar máximo ${MAX_SELECTABLE} asientos.`);
+          setWarning(`You can select a maximum of ${MAX_SELECTABLE} seats.`);
           return prev; // no state change
         }
         next.add(seatId);
