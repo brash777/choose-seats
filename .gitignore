@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local dev
+.env
+.env.local
+.env.*.local
+
+# Vite cache
+.vite/
+
+# Screenshots (dev utility, not part of the app)
+screenshots/
+screenshot.mjs
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db
+*.log
